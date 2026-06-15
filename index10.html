@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PZ_10</title>
+    <link rel="stylesheet" href="./style10.css" />
+  </head>
+  <body>
+    <section class="info">
+      <div class="info__icon"></div>
+      <h2 class="info__title">Личная информация</h2>
+      <div class="info__form">
+        <form class="info__form-element">
+          <input class="info__input info__input_long" placeholder="ФИО" />
+          <select class="info__input info__input_short" name="birth_year">
+            <option value="" disabled selected>Год рождения</option>
+            <option value="2000">2000</option>
+            <option value="2001">2001</option>
+            <option value="2002">2002</option>
+            <option value="2003">2003</option>
+            <option value="2004">2004</option>
+            <option value="2005">2005</option>
+            <option value="2006">2006</option>
+            <option value="2007">2007</option>
+            <option value="2008">2008</option>
+          </select>
+          <input
+            class="info__input info__input_long"
+            placeholder="Место проживания"
+          />
+          <input class="info__input info__input_long" placeholder="Skype" />
+          <input class="info__input info__input_long" placeholder="E-mail" />
+        </form>
+      </div>
+    </section>
+
+    <section class="expert">
+      <div class="expert__icon"></div>
+      <h2 class="expert__title">Расскажите о своём опыте</h2>
+
+      <form class="expert__form-container">
+        <div class="expert__form-wrap">
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked /> БЭМ/OOCSS
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" /> Styles/LESS/SASS
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked /> Работаю с
+            SVG
+          </label>
+        </div>
+
+        <div class="expert__form-wrap">
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked /> Верстаю
+            семантично
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" /> ES2015/ES2016
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked />
+            Gulp/GRUNT
+          </label>
+        </div>
+
+        <div class="expert__form-wrap">
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" /> Webpack
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked /> jQuery
+          </label>
+          <label class="expert__label">
+            <input type="checkbox" class="expert__checkbox" checked /> Использую
+            Git
+          </label>
+        </div>
+      </form>
+    </section>
+  </body>
+</html>
